@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>notes</title>
+<meta name="description" content="No notes yet.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="notes">
+<meta property="og:description" content="No notes yet.">
+<meta property="og:image" content="https://labzero.si/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preload" href="../fonts/space-grotesk-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/ibm-plex-mono-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="fx" aria-hidden="true">
+  <div class="grid"></div>
+  <svg class="grain"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.5 0"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+</div>
+
+<header class="bar">
+  <div class="shell bar-in">
+    <a class="mark" href="../">labzero</a>
+    <nav class="nav" aria-label="primary">
+      <ul>
+        <li><a href="../#about">about</a></li>
+        <li><a href="../#projects">projects</a></li>
+        <li><a href="./" aria-current="page">notes</a></li>
+        <li><a href="../#contact">contact</a></li>
+      </ul>
+    </nav>
+    <div class="pause">
+      <input type="checkbox" id="pause" role="switch">
+      <label for="pause"><span class="track" aria-hidden="true"></span><span class="tip">pause motion</span></label>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="shell page-head">
+    <h1>notes</h1>
+  </div>
+  <div class="shell">
+    <p class="empty">No notes yet.<span class="cursor" aria-hidden="true"></span></p>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-pour" aria-hidden="true"></div>
+  <div class="foot-edge" aria-hidden="true"><svg class="fe-c fe-l" viewBox="0 0 24 24"><path d="M.75 0A23.25 23.25 0 0 0 24 23.25"/></svg><svg class="fe-c fe-r" viewBox="0 0 24 24"><path d="M0 23.25A23.25 23.25 0 0 0 23.25 0"/></svg></div>
+  <div class="shell foot-in">
+    <svg class="mh mh-l" aria-hidden="true" viewBox="-20 -20 40 40"><circle class="mh-keep" r="18"/><circle class="mh-cu" r="13"/><circle class="mh-hole" r="7.5"/></svg>
+    <svg class="fd fd-l" aria-hidden="true" viewBox="-10 -10 20 20"><circle class="fd-ring" r="8"/><circle class="fd-dot" r="2.5"/></svg>
+    <p class="foot-c">© CompilingThings</p>
+    <p class="foot-rev">REV 8</p>
+    <svg class="fd fd-r" aria-hidden="true" viewBox="-10 -10 20 20"><circle class="fd-ring" r="8"/><circle class="fd-dot" r="2.5"/></svg>
+    <svg class="mh mh-r" aria-hidden="true" viewBox="-20 -20 40 40"><circle class="mh-keep" r="18"/><circle class="mh-cu" r="13"/><circle class="mh-hole" r="7.5"/></svg>
+  </div>
+</footer>
+</body>
+</html>

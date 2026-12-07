@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<!-- slot: note title, replaces the title below -->
+<title>notes</title>
+<!-- slot: <meta name="description" content="…"> -->
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="fx fx--still" aria-hidden="true">
+  <div class="grid"></div>
+</div>
+
+<!-- slot: top bar, copied from notes/index.html -->
+
+<main class="note shell">
+  <article>
+    <!-- slot: note title, as <h1> -->
+    <!-- slot: date, as <p><time datetime="YYYY-MM-DD">…</time></p> -->
+    <!-- slot: note body, as <p>, <h2>, <ul>, <pre><code> -->
+  </article>
+</main>
+
+<footer class="foot">
+  <!-- slot: footer, copied from notes/index.html -->
+</footer>
+</body>
+</html>

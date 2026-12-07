@@ -445,6 +445,21 @@ a:hover {
 .hero-text {
   pointer-events: auto;
 }
+.hero-mark {
+  display: none;
+}
+@media (min-width: 48rem) and (max-width: 59.99rem) {   /* G 2026-12-07: the right half of the hero was empty at this width
+                                                           (the board drops below the text); the big mark fills it, as in
+                                                           the brand kit's website mockup */
+  .hero-mark {
+    display: block;
+    position: absolute;
+    top: calc(var(--space-3) + 4rem);
+    right: var(--gutter);
+    width: clamp(11rem, 30vw, 16rem);
+    height: auto;
+  }
+}
 @media (min-width: 60rem) {
   .hero {
     --rb-h: calc(var(--display) * var(--cap));

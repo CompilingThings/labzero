@@ -1,4 +1,4 @@
-# labzero.si
+# LabZero
 
 LabZero, projects by CompilingThings.
 

@@ -1865,6 +1865,8 @@ a:hover {
   vector-effect: non-scaling-stroke;
 }
 .foot-in {
+  position: relative;   /* above .foot-edge, which covered the footer text and caught clicks on the credit link */
+  z-index: 1;
   display: grid;
   grid-template-columns: auto auto 1fr auto auto;
   grid-template-areas:

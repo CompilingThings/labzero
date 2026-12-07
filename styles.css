@@ -281,11 +281,15 @@ a:hover {
   color: var(--fg);
   text-decoration: none;
 }
-.mark::after {
-  content: "";
-  width: 0.55em;
-  height: 0.9em;
-  background: var(--accent);
+.mark img {
+  display: block;
+  width: auto;
+  height: 2.55rem;    /* 40.8 px tall = 141 px wide: the brand guide's smallest lockup is 140 px wide */
+}
+@media (max-width: 30rem) {   /* phones: the mark alone (brand guide: mark from 28 px), so the nav keeps one line */
+  .mark img {
+    height: 2rem;
+  }
 }
 .nav {
   grid-area: nav;
@@ -1861,6 +1865,18 @@ a:hover {
 .foot-c {
   grid-area: c;
   white-space: nowrap;
+}
+.foot-credit a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+@media (max-width: 30rem) {   /* phones: the credit on its own line under the copyright */
+  .foot-credit {
+    display: block;
+  }
+  .foot-dot {
+    display: none;
+  }
 }
 .foot-rev {
   grid-area: rev;
